@@ -1,4 +1,4 @@
-# Prometeo · Curso 2026-2027
+# Prometeo - Curso 2026-2027
 
 Repositorio de recursos docentes de **Jonathan Carrero** para las asignaturas que imparto en el colegio **Prometeo**.
 
@@ -20,7 +20,7 @@ Aquí se publica el material de clase —temario, apuntes y documentación compl
 └── Material extra/   Recursos complementarios
 ```
 
-En la raíz se encuentra además el **Calendario 26-27**, con la planificación del curso académico.
+En la raíz se encuentra, además, el **Calendario 26-27**, con la planificación del curso académico.
 
 ---
 
